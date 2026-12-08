@@ -4,7 +4,7 @@
 
 This is a personal prototype that shows tonight's anime on an M5Stack AtomS3R. For contact, please open an Issue.
 
-いまは設計中です。このリポジトリは、番組データの取得元の方に向けた案内ページとして置いています。
+2026年11月30日から、自宅の1台で動かしています。このリポジトリは、番組データの取得元の方に向けた案内ページとして置いています。
 
 ## 番組データ
 
